@@ -1,3 +1,3 @@
 - op: replace
   path: "/spec/template/spec/containers/0/image"
-  value: ghcr.io/diwise/iot-agent@sha256:7b50762aacf10f750a8e853b74fb61a9c3d221f875fd8690326033a9e13653c7
+  value: ghcr.io/diwise/iot-agent@sha256:193fbb414f480169194e909dc8241f1e9503645a8758a96edc11d166bca811f2
